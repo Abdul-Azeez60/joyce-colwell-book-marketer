@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOYCE COLWELL Book Marketer</title>
+
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#081326;
+    color:#ffffff;
+    scroll-behavior:smooth;
+}
+
+.gold{color:#d4af37;}
+.section-padding{padding:100px 0;}
+.bg-dark-section{background:#0e1b33;}
+
+/* NAVBAR */
+.navbar{
+    background:#081326;
+    padding:20px 0;
+}
+.navbar-brand{
+    color:#d4af37 !important;
+    font-weight:700;
+    font-size:22px;
+}
+.nav-link{
+    color:white !important;
+    margin-left:20px;
+}
+.nav-link:hover{
+    color:#d4af37 !important;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+}
+.hero h1{
+    font-size:60px;
+    font-weight:800;
+}
+.hero p{
+    max-width:700px;
+    margin:auto;
+    margin-top:20px;
+}
+.btn-gold{
+    background:#d4af37;
+    color:black;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:600;
+}
+.btn-gold:hover{
+    background:white;
+}
+
+/* ABOUT */
+.about-img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    overflow:hidden;
+    border:6px solid #d4af37;
+}
+.about-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* BOOK SCROLL */
+.book-wrapper{overflow:hidden;}
+.book-track{
+    display:flex;
+    gap:30px;
+    animation:scroll 10s linear infinite;
+}
+.book{
+    min-width:150px;
+}
+.book img{
+    width:100%;
+    border-radius:12px;
+}
+@keyframes scroll{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-50%);}
+}
+
+/* PLATFORMS */
+.platform img{
+    width:120px;
+    opacity:0.6;
+    transition:0.3s;
+}
+.platform img:hover{opacity:1;}
+
+/* SUCCESS STORIES */
+.story-card{
+    background:#0e1b33;
+    padding:40px;
+    border-radius:15px;
+    border:1px solid rgba(212,175,55,0.3);
+}
+.badge-gold{
+    background:#d4af37;
+    color:black;
+    padding:5px 15px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* PRICING */
+.pricing{
+    background:#0e1b33;
+    padding:50px;
+    border-radius:20px;
+    text-align:center;
+}
+.price{
+    font-size:45px;
+    font-weight:700;
+    margin:20px 0;
+}
+
+/* FLOAT BUTTONS */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:28px;
+    text-decoration:none;
+}
+#topBtn{
+    position:fixed;
+    bottom:100px;
+    right:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#d4af37;
+    display:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.hero h1{font-size:35px;}
+.section-padding{padding:70px 0;}
+}
+
+.platform-btn{
+    display:block;
+    padding:18px 15px;
+    background:#0e1b33;
+    border:1px solid rgba(212,175,55,0.4);
+    border-radius:12px;
+    color:white;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.3s;
+}
+.platform-btn:hover{
+    background:#d4af37;
+    color:black;
+    transform:translateY(-5px);
+}
+
+
+/* ===== XENOVAULT CONNECT SECTION ===== */
+
+.xenovault-connect-ai92 {
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    padding: 120px 8%;
+    text-align: center;
+    color: white;
+}
+
+/* TITLE */
+.xv-title-ai92 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.xv-title-ai92 span {
+    color: #d4af37;
+}
+
+.xv-underline-ai92 {
+    width: 100px;
+    height: 3px;
+    background: #d4af37;
+    margin: 20px auto 70px auto;
+}
+
+/* CARDS */
+.xv-cards-ai92 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.xv-link-ai92 {
+    text-decoration: none;
+    color: inherit;
+}
+
+.xv-card-ai92 {
+    background: #0b1220;
+    padding: 50px 30px;
+    width: 320px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.xv-card-ai92:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.xv-icon-ai92 {
+    font-size: 40px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.xv-card-ai92 h3 {
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.xv-card-ai92 p {
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+/* FLOATING WHATSAPP */
+.xv-floating-wa92 {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* SCROLL BUTTON */
+#xvScrollTop92 {
+    position: fixed;
+    bottom: 110px;
+    right: 30px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+}
+.btn-gold:hover{
+    color: black;
+}
+
+
+        .xyralis-authors-section {
+  background: #0b1426;
+}
+
+.xyralis-gold {
+  color: #ffc400;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.xyralis-main-title {
+  color: #ffffff;
+  font-size: 36px;
+}
+
+.xyralis-card {
+  background: linear-gradient(145deg, #0f1b33, #0c1629);
+  border: 1px solid rgba(255, 196, 0, 0.15);
+  border-radius: 12px;
+  padding: 25px;
+  color: #d6e1ff;
+  transition: 0.3s ease;
+}
+
+.xyralis-card:hover {
+  transform: translateY(-6px);
+  border-color: #ffc400;
+}
+
+.xyralis-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffc400;
+}
+
+.xyralis-name {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  margin: 0;
+}
+
+.xyralis-book {
+  color: #ffc400;
+  font-style: italic;
+  margin: 0;
+  font-size: 14px;
+}
+
+.xyralis-badge {
+  display: inline-block;
+  background: #1a243d;
+  color: #ffc400;
+  padding: 6px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.xyralis-text {
+  color: #a9b6d3;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.xyralis-highlight {
+  margin-top: 15px;
+  color: #ffc400;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+
+
+.ultrazynq-v9-testimonial-orbit {
+  background-color: #071126;
+  padding: 110px 0;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-subtag {
+  color: #c8a84d;
+  letter-spacing: 5px;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-mainheading {
+  color: #e5e5e5;
+  font-weight: 800;
+  font-size: 54px;
+  letter-spacing: 1px;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-mainheading span {
+  color: #c8a84d;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-goldline {
+  width: 130px;
+  height: 2px;
+  background: #c8a84d;
+  margin: 25px auto 0;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-cardbox {
+  position: relative;
+  background: #0d1b34;
+  padding: 45px 35px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.05);
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-cardbox:hover {
+  border-color: rgba(200,168,77,0.6);
+  transform: translateY(-6px);
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-quotecontent {
+  color: #d4d9e4;
+  font-size: 18px;
+  line-height: 1.8;
+  font-style: italic;
+  margin-bottom: 35px;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-author {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-role {
+  color: #8da2c4;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.ultrazynq-v9-testimonial-orbit .ultrazynq-v9-quotemark {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 65px;
+  color: rgba(200,168,77,0.25);
+  font-weight: bold;
+}
+.zxq9-pricing-wrapper {
+   background:#081226; color:#cbd5e1; 
+  }
+.zxq9-subtitle { color:#c9a227; letter-spacing:3px; font-size:14px; }
+.zxq9-title { font-size:48px; font-weight:700; color:#fff; }
+.zxq9-title span { color:#c9a227; }
+.zxq9-description { max-width:600px; margin:20px auto 0; color:#94a3b8; }
+
+.zxq9-card {
+  background:#0f1b34;
+  padding:40px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,0.05);
+  transition:0.3s;
+}
+.zxq9-card:hover { transform:translateY(-6px); }
+
+.zxq9-card-title { color:#fff; font-weight:600; }
+.zxq9-timeline { color:#c9a227; }
+.zxq9-price { font-size:40px; font-weight:700; color:#c9a227; margin:15px 0; }
+.zxq9-card-text { color:#94a3b8; }
+
+.zxq9-section-heading {
+  color:#fff;
+  margin-top:25px;
+  margin-bottom:10px;
+  font-size:14px;
+  letter-spacing:1px;
+}
+
+.zxq9-list { list-style:none; padding-left:0; }
+.zxq9-list li {
+  margin-bottom:8px;
+  padding-left:18px;
+  position:relative;
+  color:#94a3b8;
+}
+.zxq9-list li::before {
+  content:"–";
+  position:absolute;
+  left:0;
+  color:#c9a227;
+}
+
+.zxq9-featured {
+  border:1px solid #c9a227;
+  box-shadow:0 0 30px rgba(201,162,39,0.25);
+}
+
+.zxq9-badge {
+  position:absolute;
+  top:-14px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#c9a227;
+  color:#000;
+  padding:6px 18px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:600;
+}
+
+.zxq9-btn-outline {
+  background:transparent;
+  border:1px solid #c9a227;
+  color:#c9a227;
+  padding:12px;
+  border-radius:8px;
+  transition:0.3s;
+}
+.zxq9-btn-outline:hover {
+  background:#c9a227;
+  color:#000;
+}
+
+.zxq9-btn-solid {
+  background:linear-gradient(135deg,#c9a227,#b48c1f);
+  border:none;
+  color:#000;
+  padding:12px;
+  border-radius:8px;
+  font-weight:600;
+}
+
+.zxq9-payment { color:#94a3b8; 
+}
+
+
+
+
+#a9xk2v-footer-isolated-root {
+  background-color: #071126;
+  padding: 70px 20px 30px;
+  color: #a9b7d0;
+  font-family: inherit;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Top Row */
+#a9xk2v-footer-isolated-root .a9xk2v-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-brand {
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: #c8a84d;
+  margin: 0 0 8px 0;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-brand span {
+  color: #ffffff;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-tagline {
+  margin: 0;
+  font-size: 15px;
+  color: #8da2c4;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-right {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-right a {
+  text-decoration: none;
+  color: #a9b7d0;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-right a:hover {
+  color: #c8a84d;
+}
+
+/* Divider */
+#a9xk2v-footer-isolated-root .a9xk2v-divider {
+  height: 1px;
+  background-color: #c8a84d;
+  opacity: 0.5;
+  margin: 40px 0 25px;
+}
+
+/* Bottom Row */
+#a9xk2v-footer-isolated-root .a9xk2v-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #8da2c4;
+}
+
+#a9xk2v-footer-isolated-root .a9xk2v-bottom-row p {
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  #a9xk2v-footer-isolated-root .a9xk2v-top-row,
+  #a9xk2v-footer-isolated-root .a9xk2v-bottom-row {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  #a9xk2v-footer-isolated-root .a9xk2v-right {
+    justify-content: center;
+  }
+}
+
+.see{
+  font-family: "DM Sans", sans-serif;
+  color: rgb(125, 119, 119);
+}
+.let{
+  font-family: "DM Sans", sans-serif;
+}
+
+
+
+
+
+.zxq9-faq-scope {
+  background: linear-gradient(180deg, #061a2f 0%, #081f3d 100%);
+}
+
+.zxq9-faq-title {
+  font-size: 42px;
+  letter-spacing: 1px;
+}
+
+.zxq9-faq-accordion .accordion-item {
+  background-color: #0c2442;
+  border: none;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.zxq9-faq-accordion .accordion-button {
+  background-color: #0f2b4f;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 20px 25px;
+  box-shadow: none;
+}
+
+.zxq9-faq-accordion .accordion-button:not(.collapsed) {
+  background-color: #123764;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.zxq9-faq-accordion .accordion-button::after {
+  filter: invert(1);
+}
+
+.zxq9-faq-accordion .accordion-body {
+  background-color: #0c2442;
+  color: #cfd8e3;
+  padding: 20px 25px;
+  font-size: 16px;
+}
+
+.zxq9-faq-accordion .active-highlight {
+  border: 2px solid #1e4f8a;
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+<a class="navbar-brand let" href="#" >JOYCE COLWELL</a>
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#books">Books</a></li>
+<li class="nav-item"><a class="nav-link" href="#platforms">Platforms</a></li>
+<li class="nav-item"><a class="nav-link" href="#stories">Success</a></li>
+<li class="nav-item"><a class="nav-link" href="#pricing">Plans</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero container">
+<div>
+<h1>Your Book Deserves <span class="gold">A Bigger Audience</span></h1>
+<p class="let">Joyce helps authors sell more books through strategic marketing, brand positioning, and high-converting campaigns that turn readers into loyal fans.</p>
+<a href="#pricing" class="btn btn-gold mt-4">Choose Your Plan</a>
+</div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section-padding bg-dark-section">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-6 text-center mb-4 mb-lg-0">
+<div class="about-img">
+<img src="images/JOYCE.jpeg">
+</div>
+</div>
+<div class="col-lg-6">
+<h5 class="fw-bold mb-4">About Us</h5>
+<h1>Hi, I'm <span class="gold fw-bold">Joyce</span></h1>
+<p class="see">
+  I'm a book marketing specialist based in the United Kingdom. I help authors, independent publishers,
+ and traditional publishers bring their books to the right readers and maximize their visibility.
+
+<p class="see">With a focus on strategic promotion, I connect books with media outlets, podcasts, online platforms,
+ and book communities to ensure they reach the audiences who will love them.</p>
+
+<p class="see">My goal is simple: to make sure your book is seen, noticed, and remembered.</p>
+
+<p class="see">I offer flexible marketing packages to suit different needs and budgets. Start with as little
+as $400 with the Basic plan, or go with Standard & Premium for the most comprehensive marketing
+ support, giving your book the strongest visibility and best results.</p>
+
+<p class="see">From media features and reviews to social media campaigns and podcast appearances, I create campaigns that
+highlight your book and reach the right readers, all while keeping the process professional,
+effective, and results-focused.</p>
+
+<p class="see">Whether you're launching your first book or promoting your latest release, I'm here
+to help you grow your audience, increase your reach, and share your story with the world.</p>
+
+<p class="see">From debut authors to bestselling writers, I provide structured campaigns that deliver long-term growth.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MOVING BOOKS -->
+<section id="books" class="section-padding text-center">
+<div class="container">
+<h2 class="fw-bold mb-5">Books I've've Promoted</h2>
+<div class="book-wrapper">
+<div class="book-track">
+<div class="book"><img src="images/book1.jpg">Educated</div>
+<div class="book"><img src="images/book 2.jpg">Americanah</div>
+<div class="book"><img src="images/book 3.jpg">The vanishing half</div>
+<div class="book"><img src="images/book 4.jpg">Becoming</div>
+<div class="book"><img src="images/book 7.jpg">Atomic habits</div>
+<div class="book"><img src="images/book 6.jpg">The underground railroad</div>
+<div class="book"><img src="images/book 8.jpg">Where the crawdads</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PLATFORMS -->
+<section id="platforms" class="section-padding bg-dark-section text-center">
+<div class="container">
+<h2 class="fw-bold mb-5">Platforms We Work With</h2>
+
+<div class="row g-4 justify-content-center">
+
+<!-- ROW 1 -->
+<div class="col-6 col-md-3">
+<a href="https://kdp.amazon.com" target="_blank" class="platform-btn">Amazon KDP</a>
+</div>
+
+<div class="col-6 col-md-3">
+<a href="https://press.barnesandnoble.com" target="_blank" class="platform-btn">Barnes & Noble Press</a>
+</div>
+
+<div class="col-6 col-md-3">
+<a href="https://www.audible.com" target="_blank" class="platform-btn">Audible</a>
+</div>
+
+<div class="col-6 col-md-3">
+<a href="https://www.ingramspark.com" target="_blank" class="platform-btn">IngramSpark</a>
+</div>
+
+<!-- ROW 2 -->
+<div class="col-6 col-md-3">
+<a href="https://books.apple.com" target="_blank" class="platform-btn">Apple Books</a>
+</div>
+
+<div class="col-6 col-md-3">
+<a href="https://www.kobo.com/writinglife" target="_blank" class="platform-btn">Kobo Writing Life</a>
+</div>
+
+<div class="col-6 col-md-3">
+<a href="https://www.goodreads.com" target="_blank" class="platform-btn">Goodreads</a>
+</div>
+
+<div class="col-6 col-md-3">
+<a href="https://www.bookbub.com" target="_blank" class="platform-btn">BookBub</a>
+</div>
+
+</div>
+</div>
+</section>
+
+
+
+
+<section class="xyralis-authors-section py-5" id="stories">
+  <div class="container text-center">
+
+    <!-- TOP HEADING -->
+    <h6 class="xyralis-gold text-uppercase">Proof Of Impact</h6>
+    <h2 class="fw-bold mb-5 xyralis-main-title">Success Stories</h2>
+
+    <div class="row g-4 text-start">
+
+      <!-- CARD 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="xyralis-card h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="images/chidima.jpg" class="xyralis-avatar me-3">
+            <div>
+              <h5 class="xyralis-name">CHIMAMANDA NGOZI ADICHIE</h5>
+              <p class="xyralis-book">"Americanah"</p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <span class="xyralis-badge">★ NYT BESTSELLER</span>
+            <span class="xyralis-badge">★ AWARD WINNER</span>
+          </div>
+          <p class="xyralis-text">
+            Sold over 500K copies worldwide, became a bestseller across multiple continents.
+          </p>
+          <div class="xyralis-highlight">500K+ COPIES SOLD</div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="xyralis-card h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="images/deliga.jpg" class="xyralis-avatar me-3">
+            <div>
+              <h5 class="xyralis-name">DELIA OWENS</h5>
+              <p class="xyralis-book">"Where the Crawdads Sing"</p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <span class="xyralis-badge">★ NYT #1</span>
+            <span class="xyralis-badge">★ FILM ADAPTATION</span>
+          </div>
+          <p class="xyralis-text">
+            Strategic marketing turned a debut novel into a phenomenon with 15M+ copies and a major film.
+          </p>
+          <div class="xyralis-highlight">15M+ COPIES SOLD</div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="xyralis-card h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="images/colson.jpg" class="xyralis-avatar me-3">
+            <div>
+              <h5 class="xyralis-name">COLSON WHITEHEAD</h5>
+              <p class="xyralis-book">"The Underground Railroad"</p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <span class="xyralis-badge">★ PULITZER PRIZE</span>
+            <span class="xyralis-badge">★ OPRAH'S BOOK CLUB</span>
+          </div>
+          <p class="xyralis-text">
+            Pulitzer Prize winner propelled by a masterclass campaign, Oprah's Book Club & beyond.
+          </p>
+          <div class="xyralis-highlight">PULITZER WINNER</div>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="xyralis-card h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="images/brit.jpg" class="xyralis-avatar me-3">
+            <div>
+              <h5 class="xyralis-name">BRIT BENNETT</h5>
+              <p class="xyralis-book">"The Vanishing Half"</p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <span class="xyralis-badge">★ NYT #1</span>
+            <span class="xyralis-badge">★ GOODREADS CHOICE</span>
+          </div>
+          <p class="xyralis-text">
+            Debuted at #1 on the NYT Bestseller list, driven by precision digital marketing.
+          </p>
+          <div class="xyralis-highlight">#1 NYT BESTSELLER</div>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="xyralis-card h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="images/michelle.jpg" class="xyralis-avatar me-3">
+            <div>
+              <h5 class="xyralis-name">MICHELLE OBAMA</h5>
+              <p class="xyralis-book">"Becoming"</p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <span class="xyralis-badge">★ GLOBAL BESTSELLER</span>
+            <span class="xyralis-badge">★ RECORD-BREAKING</span>
+          </div>
+          <p class="xyralis-text">
+            Became one of the best-selling memoirs in history with over 17M copies sold worldwide.
+          </p>
+          <div class="xyralis-highlight">17M+ COPIES SOLD</div>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="xyralis-card h-100">
+          <div class="d-flex align-items-center mb-3">
+            <img src="images/james.jpg" class="xyralis-avatar me-3">
+            <div>
+              <h5 class="xyralis-name">JAMES CLEAR</h5>
+              <p class="xyralis-book">"Atomic Habits"</p>
+            </div>
+          </div>
+          <div class="mb-3">
+            <span class="xyralis-badge">★ 10M+ SOLD</span>
+            <span class="xyralis-badge">★ SELF-HELP #1</span>
+          </div>
+          <p class="xyralis-text">
+            Precision marketing and community building turned this self-help book into a global phenomenon.
+          </p>
+          <div class="xyralis-highlight">GLOBAL BESTSELLER</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="success-stories" class="ultrazynq-v9-testimonial-orbit">
+  <div class="container text-center">
+
+    <p class="ultrazynq-v9-subtag text-uppercase">Testimonials</p>
+
+    <h2 class="ultrazynq-v9-mainheading">
+      WHAT AUTHORS ARE <span>SAYING</span>
+    </h2>
+
+    <div class="ultrazynq-v9-goldline"></div>
+
+    <div class="row g-4 text-start mt-5">
+
+      <!-- Card 1 -->
+      <div class="col-lg-4">
+        <div class="ultrazynq-v9-cardbox">
+          <div class="ultrazynq-v9-quotemark">”</div>
+
+          <p class="ultrazynq-v9-quotecontent">
+            “Joyce  completely transformed my book launch. I went from zero visibility
+            to selling out my first print run in three weeks. His strategy is unmatched.”
+          </p>
+
+          <h6 class="ultrazynq-v9-author">CHARLOTTE M.</h6>
+          <p class="ultrazynq-v9-role">SELF-PUBLISHED AUTHOR</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4">
+        <div class="ultrazynq-v9-cardbox">
+          <div class="ultrazynq-v9-quotemark">”</div>
+
+          <p class="ultrazynq-v9-quotecontent">
+            “Working with Joyce felt like having a secret weapon. He understood my audience
+            better than I did and built a campaign that delivered real, measurable results.”
+          </p>
+
+          <h6 class="ultrazynq-v9-author">GRACE O.</h6>
+          <p class="ultrazynq-v9-role">NON-FICTION AUTHOR</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4">
+        <div class="ultrazynq-v9-cardbox">
+          <div class="ultrazynq-v9-quotemark">”</div>
+
+          <p class="ultrazynq-v9-quotecontent">
+            “I’d been struggling to market my book for months. Joyce stepped in,
+            repositioned everything, and within weeks I was getting featured on major platforms.”
+          </p>
+
+          <h6 class="ultrazynq-v9-author">MICHAEL T.</h6>
+          <p class="ultrazynq-v9-role">FIRST-TIME AUTHOR</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="pricing" class="zxq9-pricing-wrapper py-5">
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="text-center zxq9-pricing-header mb-5">
+      <p class="zxq9-subtitle">TIMELINE & PACKAGES</p>
+      <h2 class="zxq9-title">CHOOSE YOUR <span>PLAN</span></h2>
+      <p class="zxq9-description">
+        Select the package that aligns with your goals and let's take your book to the world.
+      </p>
+    </div>
+  
+
+    <div class="row g-4">
+
+      <!-- BASIC -->
+      <div class="col-lg-4">
+        <div class="zxq9-card h-100">
+          <h4 class="zxq9-card-title">BASIC PACKAGE</h4>
+          <p class="zxq9-timeline">⏱ 14–21 Days</p>
+          <div class="zxq9-price">$400</div>
+
+          <p class="zxq9-card-text">
+            A focused visibility campaign designed to introduce your book to the right audience.
+          </p>
+
+          <h6 class="zxq9-section-heading">WHAT YOU GET</h6>
+          <ul class="zxq9-list">
+            <li>Targeted placement in 5–7 communities</li>
+            <li>5 professionally designed visual assets</li>
+            <li>Structured posting schedule</li>
+            <li>Audience-focused captions</li>
+          </ul>
+
+          <h6 class="zxq9-section-heading">UNIQUE ADVANTAGE</h6>
+          <ul class="zxq9-list">
+            <li>Direct introduction into reader conversations</li>
+            <li>Strategic positioning to spark early sales</li>
+          </ul>
+
+          <a href="https://wa.me/447780799027?text=Hi%20I%27m%20interested%20in%20the%20Basic%20Package.%20Can%20you%20guide%20me%20through%20the%20next%20steps?"
+             target="_blank"
+             class="zxq9-btn-outline w-100 mt-4 text-decoration-none d-inline-flex justify-content-center align-items-center">
+             <span class="me-2">📱</span> Get Started
+          </a>
+        </div>
+      </div>
+
+      <!-- STANDARD -->
+      <div class="col-lg-4">
+        <div class="zxq9-card zxq9-featured h-100 position-relative">
+          <div class="zxq9-badge">MOST POPULAR</div>
+
+          <h4 class="zxq9-card-title">STANDARD PACKAGE</h4>
+          <p class="zxq9-timeline">⏱ 21–28 Days</p>
+          <div class="zxq9-price">$750</div>
+
+          <p class="zxq9-card-text">
+            A structured multi-platform campaign built to create steady visibility and engagement.
+          </p>
+
+          <h6 class="zxq9-section-heading">WHAT YOU GET</h6>
+          <ul class="zxq9-list">
+            <li>Placement in 10–15 engaged communities</li>
+            <li>10–12 custom visual assets</li>
+            <li>Weekly engagement tracking</li>
+            <li>Optimized captions for conversion</li>
+            <li>Targeted audience engagement strategy</li>
+          </ul>
+
+          <h6 class="zxq9-section-heading">UNIQUE ADVANTAGE</h6>
+          <ul class="zxq9-list">
+            <li>Broader yet highly targeted reach</li>
+            <li>Sustained exposure</li>
+            <li>Steady sales momentum</li>
+          </ul>
+
+          <a href="https://wa.me/447780799027?text=Hi%20I%27m%20interested%20in%20the%20Standard%20Package.%20I%27d%20like%20to%20move%20forward."
+             target="_blank"
+             class="zxq9-btn-solid w-100 mt-4 text-decoration-none d-inline-flex justify-content-center align-items-center">
+             <span class="me-2">📱</span> Get Started
+          </a>
+        </div>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="col-lg-4">
+        <div class="zxq9-card h-100">
+          <h4 class="zxq9-card-title">PREMIUM PACKAGE</h4>
+          <p class="zxq9-timeline">⏱ 28–42 Days</p>
+          <div class="zxq9-price">$1,500</div>
+
+          <p class="zxq9-card-text">
+            A high-intensity authority-building campaign focused on maximum visibility.
+          </p>
+
+          <h6 class="zxq9-section-heading">WHAT YOU GET</h6>
+          <ul class="zxq9-list">
+            <li>Placement in 20+ curated communities</li>
+            <li>18–25 premium visual assets</li>
+            <li>Multi-phase campaign execution</li>
+            <li>Authority positioning</li>
+            <li>Performance report</li>
+          </ul>
+
+          <h6 class="zxq9-section-heading">UNIQUE ADVANTAGE</h6>
+          <ul class="zxq9-list">
+            <li>Strong brand authority</li>
+            <li>Maximum visibility</li>
+            <li>Long-term consistent sales</li>
+          </ul>
+
+          <a href="https://wa.me/447780799027?text=Hi%20I%27m%20interested%20in%20the%20Premium%20Package.%20Please%20share%20the%20next%20steps."
+             target="_blank"
+             class="zxq9-btn-outline w-100 mt-4 text-decoration-none d-inline-flex justify-content-center align-items-center">
+             <span class="me-2">📱</span> Get Started
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Payment Info -->
+    <div class="text-center mt-5 zxq9-payment">
+      <p><strong>Payment Method:</strong> Bank Transfer Or Paypal</p>
+      <p><strong>Accepted Currencies:</strong> USD and GBP</p>
+    </div>
+
+  </div>
+</section> 
+
+
+
+<a href="https://wa.me/447780799027" class="whatsapp">💬</a>
+<button onclick="topFunction()" id="topBtn">↑</button>
+
+
+
+
+
+
+<section class="zxq9-faq-scope py-5">
+  <div class="container">
+    <h2 class="text-center text-white fw-bold mb-5 zxq9-faq-title">
+      Frequently Asked Questions
+    </h2>
+
+    <div class="accordion zxq9-faq-accordion" id="zxq9FaqAccordion">
+
+      <!-- Item 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#zxq9-collapseOne">
+            How soon will I see results?
+          </button>
+        </h2>
+        <div id="zxq9-collapseOne"
+          class="accordion-collapse collapse"
+          data-bs-parent="#zxq9FaqAccordion">
+          <div class="accordion-body">
+           Most authors begin seeing increased visibility and engagement within the first week. Sales traction
+            typically builds during weeks two and three as
+            the campaign gains momentum. Premium campaigns sustain results over 4–6 weeks for long-term growth.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="accordion-item active-highlight">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#zxq9-collapseTwo">
+            Do you guarantee bestseller status?
+          </button>
+        </h2>
+        <div id="zxq9-collapseTwo"
+          class="accordion-collapse collapse"
+          data-bs-parent="#zxq9FaqAccordion">
+          <div class="accordion-body">
+            Yes, I focus on strategic visibility and measurable growth.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#zxq9-collapseThree">
+            Can you promote new authors?
+          </button>
+        </h2>
+        <div id="zxq9-collapseThree"
+          class="accordion-collapse collapse"
+          data-bs-parent="#zxq9FaqAccordion">
+          <div class="accordion-body">
+            Absolutely. I create tailored campaigns specifically for new and emerging authors.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#zxq9-collapseFour">
+            Do you handle audiobook marketing?
+          </button>
+        </h2>
+        <div id="zxq9-collapseFour"
+          class="accordion-collapse collapse"
+          data-bs-parent="#zxq9FaqAccordion">
+          <div class="accordion-body">
+            Yes, I provide audiobook-specific promotional strategies and outreach.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#zxq9-collapseFive">
+            How do I get started?
+          </button>
+        </h2>
+        <div id="zxq9-collapseFive"
+          class="accordion-collapse collapse"
+          data-bs-parent="#zxq9FaqAccordion">
+          <div class="accordion-body">
+            Contact me by clicking the get started with the plan you want or texting my whatsapp number directly
+           and discuss your goals.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#zxq9-collapseSix">
+            Do you offer custom packages?
+          </button>
+        </h2>
+        <div id="zxq9-collapseSix"
+          class="accordion-collapse collapse"
+          data-bs-parent="#zxq9FaqAccordion">
+          <div class="accordion-body">
+            Yes, i create customized packages based on your needs and budget.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="xenovault-connect-ai92" id="contact">
+
+    <h2 class="xv-title-ai92">
+        LET'S <span>CONNECT</span>
+    </h2>
+    <div class="xv-underline-ai92"></div>
+
+    <div class="xv-cards-ai92">
+
+        <!-- EMAIL CARD -->
+        <a href="mailto:owolabi.kenny6002@gmail.com" class="xv-link-ai92">
+            <div class="xv-card-ai92">
+                <div class="xv-icon-ai92">✉</div>
+                <h3>EMAIL</h3>
+                <p>joycecolwell12@gmail.com</p>
+            </div>
+        </a>
+
+        <!-- WHATSAPP CARD -->
+        <a href="https://wa.me/447780799027" target="_blank" class="xv-link-ai92">
+            <div class="xv-card-ai92">
+                <div class="xv-icon-ai92">💬</div>
+                <h3>WHATSAPP</h3>
+                <p>+447780799027</p>
+            </div>
+        </a>
+
+        <!-- LOCATION CARD -->
+        <div class="xv-card-ai92">
+            <div class="xv-icon-ai92">📍</div>
+            <h3>UNITED KINGDOM</h3>
+            <p>Serving authors worldwide</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Scroll To Top -->
+<button id="xvScrollTop92">↑</button>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/447780799027" class="xv-floating-wa92" target="_blank">
+    💬
+</a>
+
+
+
+
+<footer id="a9xk2v-footer-isolated-root">
+  <div class="a9xk2v-container">
+
+    <div class="a9xk2v-top-row">
+      <div class="a9xk2v-left">
+        <h5 class="a9xk2v-brand">
+          Joyce <span>Colwell</span>
+        </h5>
+        <p class="a9xk2v-tagline">
+          Book Marketer · Strategist · Growth Partner
+        </p>
+      </div>
+
+      <div class="a9xk2v-right">
+        <a href="#about">About</a>
+        <a href="#success-stories">Success Stories</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="a9xk2v-divider"></div>
+
+    <div class="a9xk2v-bottom-row">
+      <p>© Joyce Colwell. All rights reserved.</p>
+      <p>Crafted with purpose. Built for impact.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+let topBtn=document.getElementById("topBtn");
+window.onscroll=function(){
+if(document.documentElement.scrollTop>300){
+topBtn.style.display="block";
+}else{
+topBtn.style.display="none";
+}
+};
+function topFunction(){
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+
+
+
+const xvScrollBtn = document.getElementById("xvScrollTop92");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        xvScrollBtn.style.display = "block";
+    } else {
+        xvScrollBtn.style.display = "none";
+    }
+});
+
+xvScrollBtn.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+</script>
+
+</body>
+</html>
